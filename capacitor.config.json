@@ -1,0 +1,7 @@
+{
+  "appId": "com.cooldeep502.app",
+  "appName": "COOLDEEP502",
+  "webDir": "www",
+  "server": { "androidScheme": "https" },
+  "android": { "backgroundColor": "#040918" }
+}
